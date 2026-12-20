@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-12-20T18:42:04.258Z",
+  "timestamp": "2026-12-20T21:56:08.836Z",
   "crypto": {
     "bitcoin": {
-      "usd": 46726
+      "usd": 46330
     },
     "ethereum": {
-      "usd": 1543.33
+      "usd": 1535.64
     },
     "solana": {
-      "usd": 59.93
+      "usd": 59.49
     }
   },
   "sdg": 3151
